@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.nav {
+  background-color: #282c34;
+  padding: 15px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #61dafb;
+}
+
+.nav .active {
+  color: #61dafb;
+  font-weight: bold;
+  border-bottom: 2px solid #61dafb;
+}
+
+.page {
+  padding: 40px;
+  text-align: center;
+}

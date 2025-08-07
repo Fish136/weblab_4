@@ -1,0 +1,42 @@
+.counter-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.count-display {
+  font-size: 4rem;
+  margin: 20px 0;
+}
+
+.buttons button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.buttons button:hover {
+  background-color: #45a049;
+}
+
+.buttons button:nth-child(2) {
+  background-color: #f44336;
+}
+
+.buttons button:nth-child(2):hover {
+  background-color: #d32f2f;
+}
+
+.buttons button:nth-child(3) {
+  background-color: #2196f3;
+}
+
+.buttons button:nth-child(3):hover {
+  background-color: #1976d2;
+}

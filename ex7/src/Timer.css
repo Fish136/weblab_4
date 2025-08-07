@@ -1,0 +1,48 @@
+.timer-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.time-display {
+  font-size: 4rem;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.timer-buttons button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.timer-buttons button:nth-child(1) {
+  background-color: #4caf50;
+  color: white;
+}
+
+.timer-buttons button:nth-child(1):hover {
+  background-color: #388e3c;
+}
+
+.timer-buttons button:nth-child(2) {
+  background-color: #f44336;
+  color: white;
+}
+
+.timer-buttons button:nth-child(2):hover {
+  background-color: #d32f2f;
+}
+
+.timer-buttons button:nth-child(3) {
+  background-color: #2196f3;
+  color: white;
+}
+
+.timer-buttons button:nth-child(3):hover {
+  background-color: #1976d2;
+}
